@@ -54,8 +54,9 @@ In order to make it work with external databases, set the remote address in
 DB_ADDRESS=<remote address>
 ```
 
-The service-discover hcl is generated from a packaged template on every upgrade
-and setup, so do not edit it by hand (the setup prints the keys and defaults). To finalize the configuration:
+The service-discover hcl is generated from a packaged template by the setup, so
+do not edit it by hand (the setup prints the keys and defaults; invalid values
+are ignored and the default is used). To finalize the configuration:
 
 - Execute `pending-setups` in order to register the service in
   the `service-discover`

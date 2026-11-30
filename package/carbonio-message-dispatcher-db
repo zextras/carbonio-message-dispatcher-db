@@ -76,7 +76,6 @@ export -n CONSUL_HTTP_TOKEN
 systemctl reset-failed carbonio-message-dispatcher-db-sidecar.service || true
 systemctl restart carbonio-message-dispatcher-db-sidecar.service
 trap - exit
-rc=$?
 cat << 'EOF'
 
 Sidecar Config (overridable by /etc/zextras/service-discover/carbonio-message-dispatcher-db.env, apply with carbonio-message-dispatcher-db setup)
@@ -90,4 +89,3 @@ Sidecar Config (overridable by /etc/zextras/service-discover/carbonio-message-di
 └────────────────┴───────────┘
 
 EOF
-exit "${rc}"
