@@ -1,3 +1,5 @@
+## [0.6.41](https://github.com/zextras/carbonio-message-dispatcher-db/compare/v0.6.40...v0.6.41) (2026-12-21)
+
 ## [0.6.40](https://github.com/zextras/carbonio-message-dispatcher-db/compare/v0.6.39...v0.6.40) (2026-12-15)
 
 ## [0.6.39](https://github.com/zextras/carbonio-message-dispatcher-db/compare/v0.6.38...v0.6.39) (2026-12-15)
